@@ -1,0 +1,7 @@
+{
+  "productName": "NarutoHegemony",
+  "directories": {
+    "output": "buileder"
+  },
+  "files": ["dist", "dist-electron", "node_modules"]
+}
