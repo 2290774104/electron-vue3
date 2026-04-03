@@ -1,7 +1,29 @@
 {
-  "productName": "NarutoHegemony",
+  "productName": "electron-vue3",
   "directories": {
-    "output": "buileder"
+    "output": "buileder/${version}"
   },
-  "files": ["dist", "dist-electron", "node_modules"]
+  "files": ["dist", "dist-electron", "node_modules"],
+  "mac": {
+    "artifactName": "${productName}_${version}.${ext}",
+    "target": ["dmg"]
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "artifactName": "${productName}_${version}.${ext}"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "deleteAppDataOnUninstall": false
+  },
+  "releaseInfo": {
+    "releaseNotes": "版本更新的具体内容"
+  }
 }
